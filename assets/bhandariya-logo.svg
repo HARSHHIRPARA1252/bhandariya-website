@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <rect width="1024" height="1024" fill="#161513"/>
+  <!-- Original Bhandariya Architectural Monogram: Geometric B + Upward Growth Cut -->
+  <g transform="translate(232, 192)">
+    <!-- Vertical structural spine -->
+    <polygon points="0,0 132,0 132,640 0,640" fill="#F9F8F5"/>
+    <!-- Upper architectural loop (open geometric fold) -->
+    <polygon points="132,0 416,0 508,118 416,256 132,256 132,148 352,148 378,128 352,108 132,108" fill="#F9F8F5"/>
+    <!-- Lower growth wing (strong terracotta accent) -->
+    <polygon points="132,332 456,332 560,470 456,640 132,640 132,522 384,522 418,478 384,442 132,442" fill="#C7431F"/>
+    <!-- Crisp diagonal negative-space notch separating spine & wing -->
+    <polygon points="132,256 260,256 196,332 132,332" fill="#161513"/>
+  </g>
+</svg>
