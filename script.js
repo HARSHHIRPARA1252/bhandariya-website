@@ -194,6 +194,20 @@ document.addEventListener("DOMContentLoaded", () => {
         "Challenge: Building consistent digital visibility and reaching the right audience without wasting budget on broad, untargeted campaigns.",
       solution:
         "Solution: Executed focused digital marketing for Softcolon covering audience segmentation, SEO fundamentals, social/ad creatives, and performance tracking aimed at steady, qualified growth."
+    },
+    tinitoy: {
+      category: "Web Dev · Marketing & Ads · Client: Darshan Dhameliya",
+      title: "tinitoy.com",
+      image: "assets/marketing.jpg",
+      metrics: [
+        { val: "Full Web", label: "Custom storefront" },
+        { val: "Ads + SEO", label: "Paid & organic growth" },
+        { val: "Brand Copy", label: "Content & messaging" }
+      ],
+      challenge:
+        "Challenge: Launching tinitoy.com with a complete online presence that looks trustworthy, communicates the brand clearly, and attracts ready-to-buy customers.",
+      solution:
+        "Solution: Built the tinitoy.com website end-to-end for client Darshan Dhameliya along with brand writing, digital marketing, and paid ad campaigns tailored for reach and conversions."
     }
   };
 
