@@ -199,6 +199,7 @@ document.addEventListener("DOMContentLoaded", () => {
       category: "Web Dev · Marketing & Ads · Client: Darshan Dhameliya",
       title: "tinitoy.com",
       image: "assets/marketing.jpg",
+      liveUrl: "https://tinitoy.com",
       metrics: [
         { val: "Full Web", label: "Custom storefront" },
         { val: "Ads + SEO", label: "Paid & organic growth" },
@@ -214,6 +215,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const modal = document.getElementById("case-modal");
   const modalClose = document.getElementById("modal-close");
   const modalCta = document.getElementById("modal-cta");
+  const modalLiveLink = document.getElementById("modal-live-link");
   const modalRepoLink = document.getElementById("modal-repo-link");
 
   const openModal = (key) => {
@@ -235,6 +237,15 @@ document.addEventListener("DOMContentLoaded", () => {
         </div>`
       )
       .join("");
+    if (modalLiveLink) {
+      if (data.liveUrl) {
+        modalLiveLink.href = data.liveUrl;
+        modalLiveLink.textContent = `Visit ${data.title} ↗`;
+        modalLiveLink.style.display = "inline-flex";
+      } else {
+        modalLiveLink.style.display = "none";
+      }
+    }
     if (modalRepoLink) {
       if (data.repo) {
         modalRepoLink.href = data.repo;
