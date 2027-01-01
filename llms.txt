@@ -1,0 +1,34 @@
+# Bhandariya
+
+> Founder-led digital studio by Harsh Hirpara building AI voice agents, custom automation tools, web development, digital marketing, and content & brand writing.
+
+Website: https://bhandariya.cloud.run/
+Founder: Harsh Hirpara (MCA Scholar, Alliance University · BCA, Silver Oak University)
+Email: harshhirpara1252@gmail.com
+WhatsApp: +91 93272 96088
+Portfolio: https://harshhirpara1252.github.io/harshhirpara/?v=2
+GitHub: https://github.com/HARSHHIRPARA1252
+LinkedIn: https://www.linkedin.com/in/harshhirpara12
+
+## Services
+- **Custom Tools & Automation**: AI Voice Agents & Shopify COD verification calling bots, internal dashboards, CRMs, WhatsApp automation, API integrations, micro-SaaS MVPs.
+- **Web Development**: Responsive marketing sites, SaaS sites, e-commerce storefronts, Core Web Vitals & SEO-ready architecture.
+- **Digital Marketing**: Google Search & Meta Ads, technical & local SEO, CRO, analytics & attribution.
+- **Content & Brand Writing**: Website & landing page copywriting, brand voice & storytelling, SEO blog posts, ad copy & scripts.
+
+## Starting Packages
+- Starter Launch (Single Sprint): ₹25,000+ (7–10 days)
+- Growth Build (AI Voice Agent / Full-Stack Tool): ₹65,000+ (14–28 days)
+- Scale Partner (Ongoing Marketing & SEO): ₹40,000/mo
+
+## Selected Work
+- **Shopify COD Calling Agent**: Live production AI voice agent automating outbound COD verification calls for Shopify stores.
+- **tinitoy.com**: Full website build, brand writing, digital marketing, and paid ads for client Darshan Dhameliya (https://tinitoy.com).
+- **Softcolon**: Digital marketing, audience targeting, SEO foundations, and campaign analytics.
+- **BGMI Win Predictor**: Reproducible Flask + Random Forest ML app trained on 66 BMSD (1,056 team-match rows), 18 BGIS, and 18 BMPS matches (Brier 0.0585). Repo: https://github.com/HARSHHIRPARA1252/Adst_final_project
+- **Online Quiz Portal**: Role-based Flask + SQLite assessment platform with +4/-1 scoring and brute-force lockout. Repo: https://github.com/HARSHHIRPARA1252/ONLINEQUIZPORTAL
+- **GitCommit Suite**: Python CLI + GUI multi-repo Git automation suite. Repo: https://github.com/HARSHHIRPARA1252/python-capstone-project
+- **BloodConnect 360**: Responsive emergency blood donor finder web application. Repo: https://github.com/HARSHHIRPARA1252/capstone_fft_project
+
+## Client Feedback
+- **Jay, Founder — Buzz Cado**
